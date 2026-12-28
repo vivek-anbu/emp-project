@@ -1,0 +1,10 @@
+com\example\demo\DemoApplication.class
+com\example\demo\entity\Address.class
+com\example\demo\entity\Project.class
+com\example\demo\entity\Employee.class
+com\example\demo\repo\EmployeeRepository.class
+com\example\demo\entity\Department.class
+com\example\demo\controller\EmployeeController.class
+com\example\demo\repo\ProjectRepository.class
+com\example\demo\repo\DepartmentRepository.class
+com\example\demo\config\DataLoader.class
