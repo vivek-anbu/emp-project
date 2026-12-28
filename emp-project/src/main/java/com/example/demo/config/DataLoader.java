@@ -12,9 +12,7 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class DataLoader implements CommandLineRunner {
-    private final DepartmentRepository departments;
-    private final DepartmentRepository departments;
-    private final DepartmentRepository departments;
+    private final DepartmentRepository purusoth;
     private final ProjectRepository projects;
     private final EmployeeRepository employees;
 
